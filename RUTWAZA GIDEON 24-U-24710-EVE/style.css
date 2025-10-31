@@ -1,0 +1,130 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fdefef;
+    color: rgb(46, 57, 46);
+    line-height: 1.6;
+    box-sizing: border-box;
+    
+    }
+    .button{
+        cursor: pointer;
+        background-color: rgb(226, 18, 18);
+        border-radius: 8px;
+        padding: 8px 15px;
+        display: inline;
+        font-size: 16px;
+        font-weight: bold;
+        margin: 0 0;
+        display: inline block;
+    }
+  .social-media-links{
+    align-items: center;
+  }
+
+.container{
+    width: 80%;
+    margin: aut;
+    overflow: hidden;
+}
+header {
+    background: rgb(172, 154, 172);
+    color: #fdefef;
+    padding: 1rem 0;
+}
+header.logo{
+    float: left;
+    margin: 0;
+}
+
+.container{
+    margin: 0;
+    font-size: 15px;
+}
+.features{
+text-decoration: none;
+float: left;
+margin: 1.5%;
+padding: 20px;
+background: #fff;
+}
+
+.footer{
+    text-align: center;
+    padding: none;
+    background-colo656r: rgb(221, 243, 250);
+    color: blue;
+    margin: none;
+    width: 100%;
+}
+.contact-container{
+    background-color: rgb(221, 243, 250);
+    background-image: url(images/stud.jpg );
+    border-radius: 2px;
+    padding: none;
+    margin: none;
+    max-width: 100%;
+    box-shadow: 0 4px 8px;
+    color: rgb(221, 243, 250);
+    margin-bottom: 200px;
+    margin-left: 200px;
+    padding-left: 30%;
+    padding-top: 70px;
+
+}
+.form-group{
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+.title{
+    color: #333;
+   text-align: center;
+    padding: auto;
+    margin: auto;
+}
+.about-container{
+background-color: #fdefef;
+
+}
+.about-body{
+    margin: 0;
+    padding: auto;
+}
+.nav-bar{
+    background-color: white;
+    color: white;
+    display: inline;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.logo{
+    max-width: 15px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border: 10px;}
+  .img-1{
+    box-shadow: 5px 5px 15px rgb(0, 0, 0);
+    border: 2px solid #ccc;
+  }
+    
+   
+
+.title{
+    color: aquamarine;
+    font-weight: bold;
+    font-size: xx-large;
+    text-align: center;
+    text-decoration: underline;
+}
+.nav-links{
+    text-align: center;
+}
